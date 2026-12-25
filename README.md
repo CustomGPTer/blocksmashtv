@@ -25,7 +25,7 @@ You get three shapes at a time and an 8 × 8 board. Fill a whole row or column a
 - **Journey:** 120 levels in ten worlds, with up to three stars each.
 - **Daily:** a new picture made of blocks every day, with the same 60 pieces for everyone, three medals and a streak.
 - **Relaxed:** no finish line, and undo as often as you like.
-- **Beat my board:** a 15-letter code gives a friend your pieces in the same order.
+- **Beat my board:** a 15-letter code gives a friend the same deal and your score to beat.
 
 ### Play together
 
