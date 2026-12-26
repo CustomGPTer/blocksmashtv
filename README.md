@@ -39,6 +39,7 @@ You get three shapes at a time and an 8 × 8 board. Fill a whole row or column a
 - **Six kinds of block and ten sceneries**, opened by playing.
 - **Music that follows the combo**, bold marks to tell the colours apart, and a setting for fewer flashes.
 - **A row on the TV's home screen** with your best score, your next level and today's board.
+- **Eleven languages:** English, French, Spanish, German, Portuguese (Brazil), Italian, Turkish, Indonesian, Russian, Hindi and Simplified Chinese.
 
 ## Download the Block Smash TV APK
 
