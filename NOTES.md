@@ -1,7 +1,10 @@
-Block Smash TV 1.0.3
+Block Smash TV 1.0.4
+
+Fixed
+- The Daily page now moves to the new day's board if it's left open past midnight.
+- The warning glow round the board only comes on when room is really short, and never in Relaxed.
 
 New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Block Smash TV follows your TV's language, or pick one in Settings > Language.
+- Three more languages: Indonesian, Turkish and Italian. That makes eleven.
 
-Nothing else has changed. Install over your current Block Smash TV to keep everything.
+Install over your current Block Smash TV to keep everything.
