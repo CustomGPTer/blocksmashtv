@@ -1,10 +1,7 @@
-Block Smash TV 1.0.4
+Block Smash TV 1.0.5: the right speed on slow TVs.
 
-Fixed
-- The Daily page now moves to the new day's board if it's left open past midnight.
-- The warning glow round the board only comes on when room is really short, and never in Relaxed.
+- On a very slow TV the game keeps its proper speed and shows fewer pictures of it. It used to slow down as well.
 
-New
-- Three more languages: Indonesian, Turkish and Italian. That makes eleven.
+Everything saved on the TV stays when you update.
 
-Install over your current Block Smash TV to keep everything.
+More: https://torusapps.com/blocksmashtv/
